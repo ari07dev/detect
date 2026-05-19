@@ -1,0 +1,13 @@
+ultralytics
+opencv-python
+numpy
+pandas
+openpyxl
+tensorflow
+filterpy
+lap
+scipy
+matplotlib
+supervision
+
+tensorflow 
